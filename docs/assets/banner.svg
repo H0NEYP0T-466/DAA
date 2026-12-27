@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">DAA — Design and Analysis of Algorithms</title><desc id="d">A technical algorithm notebook showing a counting-sort example, dynamic-programming matrix, directed acyclic graph, and string matching.</desc>
-<rect width="1200" height="320" fill="#eee8d5"/><path d="M45 0v320M1155 0v320" stroke="#d8c8ae" stroke-width="3"/><path d="M0 88H1200M0 240H1200" stroke="#c8c2b3" stroke-width="1.5"/>
-<g font-family="monospace" fill="#273b4a"><text x="65" y="35" font-size="19" font-weight="bold">ALGORITHM STUDIES / C++</text><text x="65" y="65" font-size="23" fill="#844e37">sorting · dynamic programming · greedy · graphs · strings</text></g>
-<text x="1135" y="65" text-anchor="end" font-family="Georgia,serif" font-size="64" font-weight="bold" fill="#273b4a">DAA</text>
-<g font-family="monospace" fill="#273b4a" font-size="17">
-<text x="70" y="115" font-weight="bold">COUNTING SORT</text>
-<g stroke="#ba8a63" stroke-width="1.5" fill="#f8f5ea"><rect x="70" y="129" width="45" height="35"/><rect x="117" y="129" width="45" height="35"/><rect x="164" y="129" width="45" height="35"/><rect x="211" y="129" width="45" height="35"/><rect x="258" y="129" width="45" height="35"/></g>
-<g text-anchor="middle" font-size="23"><text x="92" y="154">4</text><text x="139" y="154">2</text><text x="186" y="154">2</text><text x="233" y="154">3</text><text x="280" y="154">1</text></g>
-<path d="M186 166v16m-7-7 7 8 7-8" fill="none" stroke="#844e37" stroke-width="3"/>
-<g fill="#36665d"><rect x="70" y="192" width="45" height="30"/><rect x="117" y="192" width="45" height="30"/><rect x="164" y="192" width="45" height="30"/><rect x="211" y="192" width="45" height="30"/><rect x="258" y="192" width="45" height="30"/></g>
-<g fill="#fff" text-anchor="middle"><text x="92" y="213">1</text><text x="139" y="213">2</text><text x="186" y="213">2</text><text x="233" y="213">3</text><text x="280" y="213">4</text></g>
-<text x="343" y="115" font-weight="bold">DYNAMIC PROGRAMMING</text>
-<g transform="translate(343 130)" fill="#f8f5ea" stroke="#b6aa93"><rect width="210" height="90"/><path d="M42 0V90M84 0V90M126 0V90M168 0V90M0 30H210M0 60H210" fill="none"/><path d="M22 15L64 45H106L148 75H190" stroke="#844e37" stroke-width="4" fill="none"/></g>
-<text x="605" y="115" font-weight="bold">TOPOLOGICAL ORDER</text>
-<g fill="none" stroke="#36665d" stroke-width="3"><path d="M626 163L692 144M626 163L692 193M692 144L773 163M692 193L773 163M773 163L845 163"/><path d="M680 142l12 2-7 10M680 187l12 6-10 6M762 155l11 8-11 6M834 157l11 6-11 6"/></g>
-<g fill="#36665d"><circle cx="626" cy="163" r="19"/><circle cx="692" cy="144" r="19"/><circle cx="692" cy="193" r="19"/><circle cx="773" cy="163" r="19"/><circle cx="845" cy="163" r="19"/></g>
-<g fill="#fff" text-anchor="middle"><text x="626" y="169">A</text><text x="692" y="150">B</text><text x="692" y="199">C</text><text x="773" y="169">D</text><text x="845" y="169">E</text></g>
-<text x="894" y="115" font-weight="bold">STRING MATCHING</text><rect x="895" y="133" width="237" height="30" fill="#f8f5ea" stroke="#ba8a63"/><text x="905" y="154" font-size="20" letter-spacing="6">ABABACAB</text><rect x="929" y="174" width="131" height="30" fill="#844e37"/><text x="938" y="195" fill="#fff" font-size="20" letter-spacing="6">ABAC</text></g>
-<text x="600" y="286" text-anchor="middle" font-family="Georgia,serif" font-size="39" font-weight="bold" fill="#273b4a">Design and Analysis of Algorithms</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">DAA — Design and Analysis of Algorithms</title><desc id="desc">A warm editorial cover featuring sculpted bars arranged in a rising sequence, reminiscent of sorting and algorithm design.</desc>
+<defs>
+<linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4de"/><stop offset="1" stop-color="#e5cdb0"/></linearGradient>
+<linearGradient id="top" x2="1" y2="1"><stop stop-color="#ffedba"/><stop offset="1" stop-color="#df9e61"/></linearGradient>
+<linearGradient id="front" x2="0" y2="1"><stop stop-color="#d88751"/><stop offset="1" stop-color="#a24f39"/></linearGradient>
+<pattern id="dot" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#a67f62" opacity=".35"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#back)"/><path d="M0 320V231Q290 170 536 224T1200 205V320" fill="#dfbe9c" opacity=".5"/><rect width="1200" height="320" fill="url(#dot)" opacity=".5"/>
+<g transform="translate(702 32)">
+<ellipse cx="233" cy="255" rx="240" ry="24" fill="#a0775e" opacity=".18"/>
+<g stroke="#936248" stroke-width="1.5" stroke-linejoin="round">
+<path d="M10 229L59 213 113 234 64 250Z" fill="#b19072" opacity=".35"/>
+<path d="M10 197L59 181 113 202 64 218Z" fill="url(#top)"/><path d="M10 197V229L64 250V218Z" fill="url(#front)"/><path d="M64 218L113 202V234L64 250Z" fill="#9d5540"/>
+<path d="M102 149L151 133 205 154 156 170Z" fill="url(#top)"/><path d="M102 149V213L156 234V170Z" fill="url(#front)"/><path d="M156 170L205 154V218L156 234Z" fill="#9d5540"/>
+<path d="M194 99L243 83 297 104 248 120Z" fill="#f3bb77"/><path d="M194 99V197L248 218V120Z" fill="#af6550"/><path d="M248 120L297 104V202L248 218Z" fill="#844b40"/>
+<path d="M286 50L335 34 389 55 340 71Z" fill="#cce2bc"/><path d="M286 50V181L340 202V71Z" fill="#729980"/><path d="M340 71L389 55V186L340 202Z" fill="#416e61"/>
+<path d="M378 5L427-11 481 10 432 26Z" fill="#ddf0ca"/><path d="M378 5V165L432 186V26Z" fill="#8aae91"/><path d="M432 26L481 10V170L432 186Z" fill="#507c69"/>
+</g><g fill="none" stroke="#fff0cd" stroke-width="2" opacity=".55"><path d="M13 199L64 218 111 203M105 151L156 170 203 155M197 101L248 120 295 105M289 52L340 71 387 56M381 7L432 26 479 11"/></g>
+<path d="M44 259Q240 277 434 207" fill="none" stroke="#7d604e" stroke-width="2" opacity=".5"/>
+</g>
+<g fill="#322723"><text x="64" y="170" font-family="Georgia,serif" font-size="129" font-weight="bold" letter-spacing="-6">DAA</text><text x="70" y="220" font-family="Arial,sans-serif" font-size="35" font-weight="bold">Design &amp; Analysis of Algorithms</text><path d="M70 244H580" stroke="#af6550" stroke-width="3"/><text x="70" y="274" font-family="Georgia,serif" font-size="24" font-style="italic">Explore the craft of algorithms in C++.</text></g>
 </svg>
