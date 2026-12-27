@@ -1,3 +1,5 @@
+![DAA project banner](docs/assets/banner.svg)
+
 # DAA - Design and Analysis of Algorithms 🚀
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/DAA?style=for-the-badge&color=brightgreen)
