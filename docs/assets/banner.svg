@@ -1,23 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">DAA — Design and Analysis of Algorithms</title><desc id="desc">A warm editorial cover featuring sculpted bars arranged in a rising sequence, reminiscent of sorting and algorithm design.</desc>
-<defs>
-<linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4de"/><stop offset="1" stop-color="#e5cdb0"/></linearGradient>
-<linearGradient id="top" x2="1" y2="1"><stop stop-color="#ffedba"/><stop offset="1" stop-color="#df9e61"/></linearGradient>
-<linearGradient id="front" x2="0" y2="1"><stop stop-color="#d88751"/><stop offset="1" stop-color="#a24f39"/></linearGradient>
-<pattern id="dot" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#a67f62" opacity=".35"/></pattern>
-</defs>
-<rect width="1200" height="320" rx="18" fill="url(#back)"/><path d="M0 320V231Q290 170 536 224T1200 205V320" fill="#dfbe9c" opacity=".5"/><rect width="1200" height="320" fill="url(#dot)" opacity=".5"/>
-<g transform="translate(702 32)">
-<ellipse cx="233" cy="255" rx="240" ry="24" fill="#a0775e" opacity=".18"/>
-<g stroke="#936248" stroke-width="1.5" stroke-linejoin="round">
-<path d="M10 229L59 213 113 234 64 250Z" fill="#b19072" opacity=".35"/>
-<path d="M10 197L59 181 113 202 64 218Z" fill="url(#top)"/><path d="M10 197V229L64 250V218Z" fill="url(#front)"/><path d="M64 218L113 202V234L64 250Z" fill="#9d5540"/>
-<path d="M102 149L151 133 205 154 156 170Z" fill="url(#top)"/><path d="M102 149V213L156 234V170Z" fill="url(#front)"/><path d="M156 170L205 154V218L156 234Z" fill="#9d5540"/>
-<path d="M194 99L243 83 297 104 248 120Z" fill="#f3bb77"/><path d="M194 99V197L248 218V120Z" fill="#af6550"/><path d="M248 120L297 104V202L248 218Z" fill="#844b40"/>
-<path d="M286 50L335 34 389 55 340 71Z" fill="#cce2bc"/><path d="M286 50V181L340 202V71Z" fill="#729980"/><path d="M340 71L389 55V186L340 202Z" fill="#416e61"/>
-<path d="M378 5L427-11 481 10 432 26Z" fill="#ddf0ca"/><path d="M378 5V165L432 186V26Z" fill="#8aae91"/><path d="M432 26L481 10V170L432 186Z" fill="#507c69"/>
-</g><g fill="none" stroke="#fff0cd" stroke-width="2" opacity=".55"><path d="M13 199L64 218 111 203M105 151L156 170 203 155M197 101L248 120 295 105M289 52L340 71 387 56M381 7L432 26 479 11"/></g>
-<path d="M44 259Q240 277 434 207" fill="none" stroke="#7d604e" stroke-width="2" opacity=".5"/>
-</g>
-<g fill="#322723"><text x="64" y="170" font-family="Georgia,serif" font-size="129" font-weight="bold" letter-spacing="-6">DAA</text><text x="70" y="220" font-family="Arial,sans-serif" font-size="35" font-weight="bold">Design &amp; Analysis of Algorithms</text><path d="M70 244H580" stroke="#af6550" stroke-width="3"/><text x="70" y="274" font-family="Georgia,serif" font-size="24" font-style="italic">Explore the craft of algorithms in C++.</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>DAA</title><desc>Shell sort at gap two sorts the odd and even positions separately before the final pass.</desc>
+<path fill="#f9f7f2" d="M0 0h1200v300H0z"/>
+<text x="44" y="153" font-family="Arial,sans-serif" font-weight="bold" font-size="136" fill="#152653">DAA</text>
+<text x="52" y="210" font-family="Arial,sans-serif" font-size="30" fill="#152653">Design and Analysis of Algorithms</text>
+<g font-family="monospace" font-size="42" text-anchor="middle">
+<path fill="#1c4f9c" d="M606 44h80v78h-80zM786 44h80v78h-80zM966 44h80v78h-80zM606 177h80v78h-80zM786 177h80v78h-80zM966 177h80v78h-80z"/>
+<path fill="#b64221" d="M696 44h80v78h-80zM876 44h80v78h-80zM1056 44h80v78h-80zM696 177h80v78h-80zM876 177h80v78h-80zM1056 177h80v78h-80z"/>
+<g fill="white"><text x="646" y="98">8</text><text x="736" y="98">3</text><text x="826" y="98">6</text><text x="916" y="98">1</text><text x="1006" y="98">5</text><text x="1096" y="98">2</text>
+<text x="646" y="231">5</text><text x="736" y="231">1</text><text x="826" y="231">6</text><text x="916" y="231">2</text><text x="1006" y="231">8</text><text x="1096" y="231">3</text></g>
+<text x="871" y="158" font-size="25" fill="#152653">Shell sort · gap 2</text>
+</g></svg>
